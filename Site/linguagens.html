@@ -1,66 +1,222 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Linguagens Populares</title>
+    <link rel="stylesheet" href="linguagens.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: linear-gradient(to bottom, #020617, #03112b);
+
+            padding: 30px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 42px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .secao {
+            background: #0f172a;
+
+            padding: 30px;
+            border-radius: 18px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            transition: 0.3s;
+
+            border: 1px solid rgba(255, 255, 255, 0.03);
+
+            cursor: pointer;
+        }
+
+        .secao:hover {
+            transform: translateY(-5px);
+            background: #162033;
+        }
+
+        .texto {
+            max-width: 70%;
+        }
+
+        .secao h2 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+            font-size: 24px;
+        }
+
+        .secao p {
+            color: #94a3b8;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-container img {
+            width: 100px;
+            height: 100px;
+
+            object-fit: contain;
+
+            transition: 0.3s;
+        }
+
+        .secao:hover img {
+            transform: scale(1.08);
+        }
+
+    </style>
+
 </head>
 
 <body>
 
-    <header></header>
-
     <div class="container">
 
-        <h1>Linguagem Populares</h1>
+        <h1>Linguagens Populares</h1>
 
-        <div class="secao">
-            <h2>HTML + CSS</h2>
-            <p>Linguagens de programação oficiais e independentes.</p>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/3840px-HTML5_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="html">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/500px-CSS3_logo_and_wordmark.svg.png" alt="">
+        <div class="grid">
+
+            <!-- HTML + CSS -->
+            <div class="secao">
+
+                <div class="texto">
+                    <h2>HTML + CSS</h2>
+                    <p>Linguagens independentes e oficiais para sites web.</p>
+                </div>
+
+                <div class="logo-container">
+
+                    <img class="" src="./ImG/HTML-CSS.png"
+                        alt="HTML e CSS">
+
+                </div>
+
+            </div>
+
+            <!-- JavaScript -->
+            <div cl+ass="secao">
+
+                <div class="texto">
+                    <h2>JavaScript</h2>
+                    <p>Interatividade e funcionalidades.</p>
+                </div>
+
+                <div class="logo-container">
+
+                    <img src="./ImG/JS.png"
+                        alt="JavaScript">
+
+                </div>
+
+            </div>
+
+            <!-- Python -->
+            <div class="secao">
+
+                <div class="texto">
+                    <h2>Python</h2>
+                    <p>IA, automação e dados.</p>
+                </div>
+
+                <div class="logo-container">
+
+                    <img src="./ImG/PYTHON.png"
+                        alt="Java">
+
+                </div>
+
+            </div>
+
+            <!-- Java -->
+            <div class="secao">
+
+                <div class="texto">
+                    <h2>Java</h2>
+                    <p>Aplicações empresariais e Android.</p>
+                </div>
+
+                <div class="logo-container">
+
+                    <img src="./ImG/JAVA.webp"
+                        alt="Python">
+
+                </div>
+
+            </div>
+
+            <!-- C# -->
+            <div class="secao">
+
+                <div class="texto">
+                    <h2>C#</h2>
+                    <p>Muito usado em jogos.</p>
+                </div>
+
+                <div class="logo-container">
+
+                    <img src="./ImG/C.png" alt="C#">
+
+                </div>
+
+            </div>
+
+            <!-- PHP -->
+            <div class="secao">
+
+                <div class="texto">
+                    <h2>PHP</h2>
+                    <p>Back-end para web.</p>
+                </div>
+
+                <div class="logo-container">
+
+                    <img src="./ImG/PHP.svg" alt="PHP">
+
+                </div>
+
+            </div>
+
         </div>
-
-        <div class="secao">
-            <h2>Python</h2>
-            <p>IA, automação e dados.</p>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/2280px-Python-logo-notext.svg.png" alt="C#">
-        </div>
-
-        <div class="secao">
-            <h2>C#</h2>
-            <p>Muito usado em jogos.</p>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Csharp_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Python">
-        </div>
-
-        <div class="secao">
-            <h2>JavaScript</h2>
-            <p>Interatividade e funcionalidades.</p>
-            <img src="https://logos-world.net/wp-content/uploads/2023/02/JavaScript-Logo.png" alt="JavaScript">
-        </div>
-
-        <div class="secao">
-            <h2>Java</h2>
-            <p>Aplicações empresariais e Android.</p>
-            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/960px-Java_programming_language_logo.svg.png" alt="">
-        </div>
-
-        <div class="secao">
-            <h2>PHP</h2>
-            <p>Back-end para web.</p>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg" alt="">
-        </div>
-
 
     </div>
-
-    <footer>
-        <p></p>
-    </footer>
-
-
 
 </body>
 

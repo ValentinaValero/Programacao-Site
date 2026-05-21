@@ -1,0 +1,29 @@
+
+        @media (max-width: 700px) {
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .secao {
+                padding: 22px;
+            }
+
+            .secao h2 {
+                font-size: 20px;
+            }
+
+            .secao p {
+                font-size: 14px;
+            }
+
+            .logo-container img {
+                width: 45px;
+                height: 45px;
+            }
+
+        }
